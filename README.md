@@ -4,9 +4,11 @@
 
 ## 파일
 
-| 릴리스 | 파일 | 크기 | sha256 |
+| 폴더 | 파일 | 크기 | sha256(합친 파일) |
 |---|---|---|---|
 | u2net-human-v1 | u2net_human_seg.tflite | 175,988,956 바이트 | 81ce7b8b9b56948ab925b1bdace8d269d02e75fc58f482c0afde9f64df1c75f6 |
+
+GitHub 은 100MB 넘는 파일을 받지 않아서 90,000,000 바이트씩 `.000`, `.001` 조각으로 나눠 올렸어요. 앱은 조각을 차례로 받아 이어 붙인 뒤 sha256 을 대조해요. 직접 합치려면 `cat u2net_human_seg.tflite.* > u2net_human_seg.tflite`.
 
 ## 출처와 라이선스
 
